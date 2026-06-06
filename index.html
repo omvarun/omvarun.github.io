@@ -335,7 +335,7 @@ section{padding:6rem 3.5rem}
   position:relative;
 }
 .pricing-card::before{
-  content:'Founding Offer';
+  content:'Offer Price';
   position:absolute;top:-1px;left:2rem;
   background:var(--orange);color:#fff;
   font-family:'DM Mono',monospace;
@@ -479,7 +479,6 @@ footer{
 <!-- HERO -->
 <section class="hero">
   <div class="hero-left">
-    <p class="eyebrow">Online Education · Tamil Nadu</p>
     <h1 class="hero-title">Learn to build.<br><span>Ship it</span><br>yourself.</h1>
     <p class="hero-body">KSN Smart Solutions teaches backend development the way it's actually done — with real tools, real deployments, and no hand-holding.</p>
     <div class="hero-actions">
@@ -510,10 +509,6 @@ footer{
         <span class="hstat-n">Live</span>
         <span class="hstat-l">Sessions</span>
       </div>
-      <div class="hstat">
-        <span class="hstat-n">∞</span>
-        <span class="hstat-l">Access</span>
-      </div>
     </div>
   </div>
 </section>
@@ -532,7 +527,7 @@ footer{
       <p class="sec-label">About Us</p>
       <h2 class="sec-title">Built for learners who want to do real work.</h2>
       <div class="about-body">
-        <p>KSN Smart Solutions is an education company from Tamil Nadu focused on one thing: giving you skills that translate directly to work. Every topic we teach, we teach because it shows up in real projects.</p>
+        <p>KSN Smart Solutions is focused on one thing: giving you skills that translate directly to work. Every topic we teach, we teach because it shows up in real projects.</p>
         <p>We don't rush through theory to say we covered it. We slow down on what matters — how a caching layer actually improves your API, how secrets management works when your app is live, how Docker changes your entire dev workflow.</p>
       </div>
     </div>
@@ -584,8 +579,8 @@ footer{
           <span class="mod-arr">›</span>
         </div>
         <div class="mod-body">
-          <div class="topic">Django — models, views, ORM, admin, DRF</div>
-          <div class="topic">FastAPI — async routes, Pydantic, dependency injection</div>
+          <div class="topic">Django — models, views, ORM, admin</div>
+          <div class="topic">FastAPI — async routes</div>
           <div class="topic">When to use which framework</div>
         </div>
       </div>
@@ -597,8 +592,6 @@ footer{
         </div>
         <div class="mod-body">
           <div class="topic">PostgreSQL — schema design, indexes, query tuning</div>
-          <div class="topic">Migrations, seeding, ORM vs raw SQL</div>
-          <div class="topic">Transactions and connection pooling</div>
         </div>
       </div>
       <div class="mod">
@@ -622,7 +615,6 @@ footer{
         <div class="mod-body">
           <div class="topic">Redis fundamentals — keys, TTL, data types</div>
           <div class="topic">Session caching, rate limiting, task queues</div>
-          <div class="topic">Cache invalidation strategies</div>
         </div>
       </div>
       <div class="mod">
@@ -632,8 +624,7 @@ footer{
           <span class="mod-arr">›</span>
         </div>
         <div class="mod-body">
-          <div class="topic">Password hashing — bcrypt, argon2, salt</div>
-          <div class="topic">JWT tokens and OAuth2 flows</div>
+          <div class="topic">Password hashing — sha256</div>
           <div class="topic">Input validation and secure API design</div>
         </div>
       </div>
@@ -645,7 +636,6 @@ footer{
         </div>
         <div class="mod-body">
           <div class="topic">Threading vs multiprocessing vs asyncio</div>
-          <div class="topic">GIL, thread-safety, race conditions</div>
           <div class="topic">Background tasks in Django and FastAPI</div>
         </div>
       </div>
@@ -657,7 +647,6 @@ footer{
         </div>
         <div class="mod-body">
           <div class="topic">Dockerfiles, images, containers, networking</div>
-          <div class="topic">Docker Compose for multi-service local dev</div>
           <div class="topic">Layers, .dockerignore, health checks</div>
         </div>
       </div>
@@ -669,7 +658,6 @@ footer{
         </div>
         <div class="mod-body">
           <div class="topic">EC2, S3, RDS, IAM roles and policies</div>
-          <div class="topic">VPCs, security groups, load balancers</div>
           <div class="topic">Cost management and free-tier usage</div>
         </div>
       </div>
@@ -691,11 +679,6 @@ footer{
           <span class="mod-name">Prompt Engineering</span>
           <span class="mod-arr">›</span>
         </div>
-        <div class="mod-body">
-          <div class="topic">Calling LLM APIs from backend services</div>
-          <div class="topic">System prompts, RAG basics, tool calling</div>
-          <div class="topic">Building AI-assisted features in real apps</div>
-        </div>
       </div>
       <div class="mod">
         <div class="mod-head" onclick="tog(this)">
@@ -706,7 +689,6 @@ footer{
         <div class="mod-body">
           <div class="topic">Secrets management — .env, AWS Secrets Manager</div>
           <div class="topic">CI/CD pipelines, zero-downtime deploys</div>
-          <div class="topic">Logging, monitoring, and incident basics</div>
         </div>
       </div>
     </div>
@@ -744,15 +726,14 @@ footer{
     </div>
     <div class="pricing-card">
       <p class="price-head">Backend Engineering & Deployment Bootcamp</p>
-      <div class="price-num">₹9,999</div>
-      <p class="price-note">One-time · Lifetime access to recordings & materials</p>
+      <div class="price-num">₹1,199 + Gst </div>
+      <p class="price-note">One-time</p>
       <ul class="inc-list">
         <li><span class="inc-check">✓</span>11 modules with live sessions</li>
         <li><span class="inc-check">✓</span>Source code for every project</li>
         <li><span class="inc-check">✓</span>Private student community</li>
         <li><span class="inc-check">✓</span>Doubt-clearing sessions</li>
         <li><span class="inc-check">✓</span>Certificate of completion</li>
-        <li><span class="inc-check">✓</span>Future module updates free</li>
       </ul>
       <a href="#contact" class="price-btn">Reserve your seat</a>
     </div>
@@ -767,23 +748,23 @@ footer{
     <div>
       <p class="contact-intro">Whether it's batch timings, group enrollment, or just wanting to know if this course is the right fit — reach out. We reply promptly.</p>
       <div class="c-detail">
-        <div class="c-lbl">Business</div>
-        <div class="c-val">KSN Smart Solutions</div>
+        <div class="c-lbl">Contact Number</div>
+        <div class="c-val">+91 98408 93611</div>
       </div>
-      <div class="c-detail">
+      <!-- <div class="c-detail">
         <div class="c-lbl">Email</div>
         <div class="c-val">hello@ksnsmartsolutions.com</div>
-      </div>
-      <div class="c-detail">
+      </div> -->
+      <!-- <div class="c-detail">
         <div class="c-lbl">Location</div>
         <div class="c-val">Tamil Nadu, India</div>
       </div>
       <div class="c-detail">
         <div class="c-lbl">Delivery</div>
         <div class="c-val">Online — Live + Recorded</div>
-      </div>
+      </div> -->
     </div>
-    <div class="form">
+    <!-- <div class="form">
       <div class="fg">
         <label class="flbl">Your name</label>
         <input class="finp" type="text" placeholder="e.g. Karthik S"/>
@@ -803,11 +784,11 @@ footer{
       <button class="fsub" onclick="send(this)">Send Message</button>
     </div>
   </div>
-</section>
+</section> -->
 
 <footer>
   <div class="f-logo">KSN <em>Smart</em> Solutions</div>
-  <div class="f-copy">© 2025 KSN Smart Solutions · Tamil Nadu, India</div>
+  <div class="f-copy">© 2025 KSN Smart Solutions , Chennai</div>
 </footer>
 
 <script>
